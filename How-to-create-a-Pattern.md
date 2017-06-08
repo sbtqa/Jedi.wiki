@@ -50,11 +50,11 @@ Fields definition - is a text at the start of the pattern. It's including two ob
 
 1. static_fields - is a set of fields which is displaying in the popup and belongs to **the common context**.
 
-<p align="center"><img src ="https://github.com/cyberspaceru/Jedi/blob/master/wiki/imgs/popup.png"/></p>
+<p align="center"><img src ="https://github.com/sbtqa/Jedi/blob/master/wiki/imgs/popup.png"/></p>
 
 2. table_columns - are fields of a variable which you have to fill in for any node of a web page and belongs to **the section context**.
 
-<p align="center"><img src ="https://github.com/cyberspaceru/Jedi/blob/master/wiki/imgs/variable_side_bar.png"/></p>
+<p align="center"><img src ="https://github.com/sbtqa/Jedi/blob/master/wiki/imgs/variable_side_bar.png"/></p>
 
 At the end of a field of **the 'table_columns' object**, You can add only one from following tags:
 * **:target:** - then a field will be a targetable text input. In our example, 'Element Name' has this tag;
@@ -105,7 +105,7 @@ For example, we have some code pattern:
 ```
 Have created variables:
 
-<p align="center"><img src ="https://github.com/cyberspaceru/Jedi/blob/master/wiki/imgs/fields_example.png"/></p>
+<p align="center"><img src ="https://github.com/sbtqa/Jedi/blob/master/wiki/imgs/fields_example.png"/></p>
 
 Then the result of our code pattern will be:
 
